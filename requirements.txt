@@ -1,0 +1,34 @@
+numpy
+opencv-python
+
+# Phase 3 (sim/) — MuJoCo world, IK, trajectory
+mujoco
+robot_descriptions
+scipy
+
+# Phase 4 (rl/) — contact-control policy training
+gymnasium
+stable-baselines3
+torch
+
+# Phase 2 (vla/) — VLA region planning
+anthropic          # Claude path, needs ANTHROPIC_API_KEY or `ant auth login`
+google-genai       # Gemini path, needs GEMINI_API_KEY (free tier: aistudio.google.com)
+pydantic
+
+# neural_paint/ — differentiable stroke optimization (2D preview only)
+# (torch already listed above)
+
+# app.py — chat frontend
+gradio
+scikit-image       # skeletonize for the "skeleton" chat command
+
+# rl/paint_with_policy_video.py — step-by-step painting video
+imageio-ffmpeg      # bundles a real ffmpeg binary; cv2's own H.264 backend is broken on this Windows build
+
+# vla/ — VLA policy (frozen SmolVLM-256M + MiniLM encoders, FiLM U-Net head)
+transformers
+pillow
+
+# vla/find_master_videos.py, human video download (CC-licensed only)
+yt-dlp
